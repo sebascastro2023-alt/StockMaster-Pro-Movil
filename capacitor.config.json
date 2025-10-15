@@ -1,0 +1,6 @@
+{
+  "appId": "com.stockmaster.app",
+  "appName": "Inventario Móvil",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

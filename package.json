@@ -1,0 +1,20 @@
+{
+  "name": "inventario-movil",
+  "version": "0.1.0",
+  "description": "Capacitor wrapper for StockMaster (Inventario Móvil) — demo build for screenshots",
+  "scripts": {
+    "build:web": "echo \"Your web assets are already in the 'www' folder.\"",
+    "cap:add:android": "npx cap add android",
+    "cap:add:ios": "npx cap add ios",
+    "cap:open:android": "npx cap open android",
+    "cap:open:ios": "npx cap open ios",
+    "cap:sync": "npx cap sync"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}
